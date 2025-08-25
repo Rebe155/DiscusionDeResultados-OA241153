@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "724859816735",
+    "project_id": "registro-5d5c0",
+    "storage_bucket": "registro-5d5c0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:724859816735:android:abed9dbf02fa1d755abe2a",
+        "android_client_info": {
+          "package_name": "com.example.registro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCglz28te2d0edpsTfsWe3LZpoDZ3AFwWQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
